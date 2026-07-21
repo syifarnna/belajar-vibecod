@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1784601628031,
+      "tag": "0000_foamy_doomsday",
+      "breakpoints": true
+    }
+  ]
+}
